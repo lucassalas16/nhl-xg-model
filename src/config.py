@@ -3,7 +3,7 @@ RAW_DIR = "data"
 CLEAN_PATH = "data/processed/shots_clean.parquet"
 
 TARGET = "goal"
-BENCHMARK = "xGoals"
+BENCHMARK = "xGoal"
 
 LEAKAGE_COLS = [
     "event", "shotWasOnGoal", "shotGeneratedRebound", "shotGoalieFroze",

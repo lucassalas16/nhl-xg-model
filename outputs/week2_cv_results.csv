@@ -1,0 +1,5 @@
+model,log_loss,brier,auc
+Base rate (always predict avg),0.2468,0.0629,0.5
+A0: distance + angle,0.2272,0.0605,0.7223
+A: all features,0.2216,0.0597,0.7503
+MoneyPuck (just for reference),0.2127,0.0572,0.7768
